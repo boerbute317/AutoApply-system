@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoApply AI 测试页面</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            color: #2c3e50;
+            font-size: 2.5rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            color: #7f8c8d;
+            font-size: 1.1rem;
+        }
+
+        .test-info {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .test-info h3 {
+            color: #3498db;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        .test-info ul {
+            color: #555;
+            line-height: 1.8;
+            padding-left: 20px;
+        }
+
+        .job-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+        }
+
+        .job-title {
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .company {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+
+        .job-description {
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .job-requirements {
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .form-container {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .form-title {
+            color: #2c3e50;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #555;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e1e8ed;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 768px) {
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .job-title {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>AutoApply AI 测试页面</h1>
+            <p>测试智能求职助手的表单填写功能</p>
+        </div>
+
+        <div class="test-info">
+            <h3>📋 测试说明</h3>
+            <p>这是一个用于测试AutoApply AI插件的模拟招聘页面。</p>
+            <ul>
+                <li>1. 确保已安装AutoApply AI Chrome插件</li>
+                <li>2. 在插件中配置好个人信息</li>
+                <li>3. 点击页面右上角的"🤖 AutoApply AI"浮动按钮</li>
+                <li>4. 观察表单是否自动填写</li>
+                <li>5. 点击"AI分析职位匹配度"测试AI功能</li>
+            </ul>
+        </div>
+
+        <div class="job-card">
+            <div class="job-title">高级前端开发工程师</div>
+            <div class="company">科技创新公司</div>
+            
+            <div class="job-description">
+                <h4>职位描述</h4>
+                <p>我们正在寻找一位经验丰富的高级前端开发工程师加入我们的技术团队。您将负责开发和维护我们的Web应用程序，与产品设计团队密切合作，为用户提供卓越的用户体验。</p>
+            </div>
+            
+            <div class="job-requirements">
+                <h4>职位要求：</h4>
+                <ul>
+                    <li>使用React、Vue.js等现代前端框架开发复杂的Web应用</li>
+                    <li>编写可维护、可扩展的JavaScript/TypeScript代码</li>
+                    <li>与UI/UX设计师协作，实现像素级完美的用户界面</li>
+                    <li>优化应用性能，确保良好的用户体验</li>
+                    <li>参与代码审查，保证代码质量</li>
+                    <li>跟上最新的前端技术趋势和最佳实践</li>
+                </ul>
+                
+                <h4>技能要求：</h4>
+                <ul>
+                    <li>3年以上前端开发经验</li>
+                    <li>精通HTML5、CSS3、JavaScript/TypeScript</li>
+                    <li>熟练使用React、Vue.js或Angular等现代前端框架</li>
+                    <li>优化应用性能，确保良好的用户体验</li>
+                    <li>参与代码审查，保证代码质量</li>
+                    <li>跟上最新的前端技术趋势和最佳实践</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="form-container" data-job-application="true">
+            <h2 class="form-title">求职申请表</h2>
+            
+            <form id="job-application-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">姓名 *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">邮箱 *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">电话</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="experience">工作经验</label>
+                        <select id="experience" name="experience">
+                            <option value="">请选择</option>
+                            <option value="0-1年">0-1年</option>
+                            <option value="1-3年">1-3年</option>
+                            <option value="3-5年">3-5年</option>
+                            <option value="5-10年">5-10年</option>
+                            <option value="10年以上">10年以上</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="education">教育背景</label>
+                    <input type="text" id="education" name="education" placeholder="如：本科 - 计算机科学与技术 - 北京大学">
+                </div>
+                
+                <div class="form-group">
+                    <label for="skills">技能特长</label>
+                    <textarea id="skills" name="skills" placeholder="请描述您的技能特长和项目经验..."></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="cover_letter">求职信</label>
+                    <textarea id="cover_letter" name="cover_letter" placeholder="请简述您申请这个职位的原因和优势..."></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">提交申请</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 引用外部JavaScript文件，避免CSP问题 -->
+    <script src="test-button.js"></script>
+</body>
+</html>

@@ -1,0 +1,315 @@
+/* AutoApply AI Content Script 样式 */
+
+/* 浮动按钮样式 */
+#autoapply-floating-btn {
+  position: fixed !important;
+  top: 50% !important;
+  right: 20px !important;
+  transform: translateY(-50%) !important;
+  z-index: 10000 !important;
+  cursor: pointer !important;
+  transition: all 0.3s ease !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+}
+
+#autoapply-floating-btn:hover {
+  transform: translateY(-50%) scale(1.05) !important;
+}
+
+.autoapply-floating-button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  color: white !important;
+  padding: 12px 16px !important;
+  border-radius: 25px !important;
+  box-shadow: 0 4px 20px rgba(102, 126, 234, 0.4) !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  min-width: 120px !important;
+  justify-content: center !important;
+}
+
+.autoapply-floating-button:hover {
+  box-shadow: 0 6px 25px rgba(102, 126, 234, 0.5) !important;
+}
+
+.button-icon {
+  font-size: 16px !important;
+}
+
+.button-text {
+  white-space: nowrap !important;
+}
+
+/* 职位分析按钮样式 */
+#autoapply-analysis-btn {
+  margin: 15px 0 !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+}
+
+.autoapply-analysis-button {
+  padding: 12px 20px !important;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  color: white !important;
+  border-radius: 8px !important;
+  cursor: pointer !important;
+  text-align: center !important;
+  font-weight: 500 !important;
+  font-size: 14px !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 2px 10px rgba(102, 126, 234, 0.3) !important;
+}
+
+.autoapply-analysis-button:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4) !important;
+}
+
+/* 通知样式 */
+#autoapply-notification {
+  position: fixed !important;
+  top: 20px !important;
+  right: 20px !important;
+  padding: 15px 20px !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3) !important;
+  z-index: 10001 !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  max-width: 300px !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  color: white !important;
+}
+
+/* 进度条样式 */
+.autoapply-progress {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  height: 3px !important;
+  background: rgba(102, 126, 234, 0.2) !important;
+  z-index: 10000 !important;
+}
+
+.autoapply-progress-bar {
+  height: 100% !important;
+  background: linear-gradient(90deg, #667eea, #764ba2) !important;
+  width: 0% !important;
+  transition: width 0.3s ease !important;
+}
+
+/* 表单高亮样式 */
+.autoapply-form-highlight {
+  outline: 2px solid #667eea !important;
+  outline-offset: 2px !important;
+  border-radius: 4px !important;
+  animation: autoapply-pulse 2s infinite !important;
+}
+
+@keyframes autoapply-pulse {
+  0% { outline-color: #667eea; }
+  50% { outline-color: #764ba2; }
+  100% { outline-color: #667eea; }
+}
+
+/* 字段填写动画 */
+.autoapply-field-filling {
+  background: rgba(102, 126, 234, 0.1) !important;
+  transition: background 0.3s ease !important;
+}
+
+.autoapply-field-success {
+  background: rgba(76, 175, 80, 0.1) !important;
+  border: 1px solid #4CAF50 !important;
+}
+
+.autoapply-field-error {
+  background: rgba(244, 67, 54, 0.1) !important;
+  border: 1px solid #f44336 !important;
+}
+
+/* 模态框样式 */
+#autoapply-analysis-modal {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+}
+
+#autoapply-analysis-modal .modal-overlay {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  background: rgba(0, 0, 0, 0.7) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  z-index: 10002 !important;
+}
+
+#autoapply-analysis-modal .modal-content {
+  background: white !important;
+  border-radius: 12px !important;
+  max-width: 500px !important;
+  width: 90% !important;
+  max-height: 80vh !important;
+  overflow-y: auto !important;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3) !important;
+}
+
+#autoapply-analysis-modal .modal-header {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  padding: 20px 24px !important;
+  border-bottom: 1px solid #eee !important;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  color: white !important;
+  border-radius: 12px 12px 0 0 !important;
+}
+
+#autoapply-analysis-modal .modal-header h3 {
+  margin: 0 !important;
+  font-size: 18px !important;
+  font-weight: 600 !important;
+}
+
+#autoapply-analysis-modal .close-btn {
+  background: none !important;
+  border: none !important;
+  font-size: 24px !important;
+  cursor: pointer !important;
+  color: white !important;
+  opacity: 0.8 !important;
+  transition: opacity 0.2s ease !important;
+}
+
+#autoapply-analysis-modal .close-btn:hover {
+  opacity: 1 !important;
+}
+
+#autoapply-analysis-modal .modal-body {
+  padding: 24px !important;
+}
+
+#autoapply-analysis-modal .match-score {
+  text-align: center !important;
+  margin-bottom: 30px !important;
+}
+
+#autoapply-analysis-modal .score-circle {
+  width: 100px !important;
+  height: 100px !important;
+  border-radius: 50% !important;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 auto 10px !important;
+  box-shadow: 0 4px 20px rgba(102, 126, 234, 0.3) !important;
+}
+
+#autoapply-analysis-modal .score {
+  color: white !important;
+  font-size: 24px !important;
+  font-weight: bold !important;
+}
+
+#autoapply-analysis-modal .analysis-details h4 {
+  color: #333 !important;
+  margin: 20px 0 10px 0 !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+}
+
+#autoapply-analysis-modal .keywords {
+  margin-bottom: 20px !important;
+}
+
+#autoapply-analysis-modal .keyword {
+  display: inline-block !important;
+  padding: 6px 12px !important;
+  margin: 3px !important;
+  border-radius: 20px !important;
+  background: linear-gradient(135deg, #e3f2fd, #f3e5f5) !important;
+  color: #1976d2 !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  border: 1px solid rgba(102, 126, 234, 0.2) !important;
+}
+
+#autoapply-analysis-modal .keyword.matched {
+  background: linear-gradient(135deg, #c8e6c9, #dcedc8) !important;
+  color: #2e7d32 !important;
+  border-color: rgba(76, 175, 80, 0.3) !important;
+}
+
+#autoapply-analysis-modal .suggestions {
+  list-style: none !important;
+  padding: 0 !important;
+}
+
+#autoapply-analysis-modal .suggestions li {
+  padding: 8px 0 !important;
+  border-bottom: 1px solid #f0f0f0 !important;
+  line-height: 1.5 !important;
+  color: #555 !important;
+  position: relative !important;
+  padding-left: 20px !important;
+}
+
+#autoapply-analysis-modal .suggestions li:before {
+  content: "💡" !important;
+  position: absolute !important;
+  left: 0 !important;
+  top: 8px !important;
+}
+
+#autoapply-analysis-modal .suggestions li:last-child {
+  border-bottom: none !important;
+}
+
+/* 响应式设计 */
+@media (max-width: 480px) {
+  #autoapply-floating-btn {
+    right: 10px !important;
+  }
+  
+  .autoapply-floating-button {
+    min-width: 100px !important;
+    padding: 10px 12px !important;
+    font-size: 12px !important;
+  }
+  
+  .button-text {
+    display: none !important;
+  }
+  
+  #autoapply-analysis-modal .modal-content {
+    width: 95% !important;
+    margin: 10px !important;
+  }
+  
+  #autoapply-analysis-modal .modal-body {
+    padding: 16px !important;
+  }
+}
+
+/* 防止与网站样式冲突 */
+#autoapply-floating-btn *,
+#autoapply-analysis-btn *,
+#autoapply-notification *,
+#autoapply-analysis-modal * {
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* 确保按钮始终可见 */
+#autoapply-floating-btn,
+#autoapply-analysis-btn {
+  pointer-events: auto !important;
+  user-select: none !important;
+}

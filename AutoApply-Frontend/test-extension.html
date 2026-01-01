@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoApply AI - 测试页面</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            background: #f5f5f5;
+            padding: 30px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        .job-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        .job-title {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .company-name {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+        .job-description {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .application-form {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+            color: #333;
+        }
+        input, textarea, select {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            font-size: 14px;
+            transition: border-color 0.3s ease;
+        }
+        input:focus, textarea:focus, select:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+        .submit-btn {
+            background: linear-gradient(135deg, #28a745, #20c997);
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+        .submit-btn:hover {
+            transform: translateY(-2px);
+        }
+        .instructions {
+            background: #e3f2fd;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border-left: 4px solid #2196f3;
+        }
+        .instructions h3 {
+            margin-top: 0;
+            color: #1976d2;
+        }
+    </style>
+</head>
+<body>
+    <div class="instructions">
+        <h3>📋 测试说明</h3>
+        <p>这是一个用于测试AutoApply AI插件的模拟招聘页面。</p>
+        <ol>
+            <li>确保已安装AutoApply AI Chrome插件</li>
+            <li>在插件中配置好个人信息</li>
+            <li>点击页面右侧的"一键填写"浮动按钮</li>
+            <li>观察表单是否自动填写</li>
+            <li>点击"AI分析职位匹配度"测试AI功能</li>
+        </ol>
+    </div>
+
+    <div class="job-header">
+        <div class="job-title">高级前端开发工程师</div>
+        <div class="company-name">科技创新公司</div>
+    </div>
+
+    <div class="job-description">
+        <h3>职位描述</h3>
+        <p>我们正在寻找一位经验丰富的高级前端开发工程师加入我们的技术团队。您将负责开发和维护我们的Web应用程序，与产品和设计团队密切合作，为用户提供卓越的用户体验。</p>
+        
+        <h4>职责要求：</h4>
+        <ul>
+            <li>使用React、Vue.js等现代前端框架开发高质量的Web应用</li>
+            <li>编写可维护、可扩展的JavaScript/TypeScript代码</li>
+            <li>与UI/UX设计师协作，实现像素级完美的用户界面</li>
+            <li>优化应用性能，确保良好的用户体验</li>
+            <li>参与代码审查，保证代码质量</li>
+            <li>跟上最新的前端技术趋势和最佳实践</li>
+        </ul>
+
+        <h4>技能要求：</h4>
+        <ul>
+            <li>3年以上前端开发经验</li>
+            <li>精通HTML5、CSS3、JavaScript/TypeScript</li>
+            <li>熟练使用React、Vue.js或Angular等现代前端框架</li>
+            <li>熟悉Webpack、Vite等构建工具</li>
+            <li>了解Node.js、Express等后端技术</li>
+            <li>具备良好的团队协作和沟通能力</li>
+            <li>有移动端开发经验者优先</li>
+        </ul>
+    </div>
+
+    <div class="container">
+        <h2>📝 职位申请表单</h2>
+        <form class="application-form" data-job-application="true">
+            <div class="form-group">
+                <label for="fullName">姓名 *</label>
+                <input type="text" id="fullName" name="fullName" required placeholder="请输入您的全名">
+            </div>
+
+            <div class="form-group">
+                <label for="email">邮箱地址 *</label>
+                <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+            </div>
+
+            <div class="form-group">
+                <label for="phone">联系电话 *</label>
+                <input type="tel" id="phone" name="phone" required placeholder="请输入您的手机号码">
+            </div>
+
+            <div class="form-group">
+                <label for="address">现居地址</label>
+                <input type="text" id="address" name="address" placeholder="请输入您的现居地址">
+            </div>
+
+            <div class="form-group">
+                <label for="linkedin">LinkedIn档案</label>
+                <input type="url" id="linkedin" name="linkedin" placeholder="https://linkedin.com/in/yourprofile">
+            </div>
+
+            <div class="form-group">
+                <label for="github">GitHub档案</label>
+                <input type="url" id="github" name="github" placeholder="https://github.com/yourusername">
+            </div>
+
+            <div class="form-group">
+                <label for="experience">工作经验年限</label>
+                <select id="experience" name="experience">
+                    <option value="">请选择</option>
+                    <option value="0-1">0-1年</option>
+                    <option value="1-3">1-3年</option>
+                    <option value="3-5">3-5年</option>
+                    <option value="5-10">5-10年</option>
+                    <option value="10+">10年以上</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="education">最高学历</label>
+                <select id="education" name="education">
+                    <option value="">请选择</option>
+                    <option value="高中">高中</option>
+                    <option value="大专">大专</option>
+                    <option value="本科">本科</option>
+                    <option value="硕士">硕士</option>
+                    <option value="博士">博士</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="school">毕业院校</label>
+                <input type="text" id="school" name="school" placeholder="请输入您的毕业院校">
+            </div>
+
+            <div class="form-group">
+                <label for="major">专业</label>
+                <input type="text" id="major" name="major" placeholder="请输入您的专业">
+            </div>
+
+            <div class="form-group">
+                <label for="skills">核心技能</label>
+                <textarea id="skills" name="skills" placeholder="请列出您的核心技能，如：React, Vue.js, JavaScript, TypeScript等"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="coverLetter">求职信</label>
+                <textarea id="coverLetter" name="coverLetter" placeholder="请简要描述为什么您适合这个职位..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="resume">上传简历</label>
+                <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx">
+            </div>
+
+            <div class="form-group">
+                <label for="expectedSalary">期望薪资</label>
+                <input type="text" id="expectedSalary" name="expectedSalary" placeholder="请输入期望薪资范围">
+            </div>
+
+            <div class="form-group">
+                <label for="startDate">可入职时间</label>
+                <input type="date" id="startDate" name="startDate">
+            </div>
+
+            <button type="submit" class="submit-btn">提交申请</button>
+        </form>
+    </div>
+
+    <script>
+        // 模拟表单提交
+        document.querySelector('.application-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('🎉 测试表单提交成功！\n\n在实际使用中，这里会提交到真实的招聘网站。');
+        });
+
+        // 添加一些交互效果
+        document.querySelectorAll('input, textarea, select').forEach(element => {
+            element.addEventListener('focus', function() {
+                this.parentElement.style.transform = 'translateY(-2px)';
+                this.parentElement.style.boxShadow = '0 4px 15px rgba(102, 126, 234, 0.2)';
+            });
+            
+            element.addEventListener('blur', function() {
+                this.parentElement.style.transform = 'translateY(0)';
+                this.parentElement.style.boxShadow = 'none';
+            });
+        });
+
+        // 检测插件是否已加载
+        setTimeout(() => {
+            const floatingBtn = document.getElementById('autoapply-floating-btn');
+            if (!floatingBtn) {
+                console.log('💡 提示：如果没有看到浮动按钮，请确保：');
+                console.log('1. 已安装AutoApply AI插件');
+                console.log('2. 插件已启用');
+                console.log('3. 刷新页面重试');
+            }
+        }, 2000);
+    </script>
+</body>
+</html>

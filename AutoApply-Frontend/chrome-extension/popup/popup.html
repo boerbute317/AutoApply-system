@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoApply AI</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <img src="../icons/icon48.png" alt="AutoApply AI" class="logo">
+      <h1>AutoApply AI</h1>
+      <p class="subtitle">Intelligent Job Assistant</p>
+    </div>
+
+    <!-- Current page status -->
+    <div class="status-section">
+      <div id="pageStatus" class="status-indicator">
+        <span class="status-dot"></span>
+        <span id="statusText">Detecting page...</span>
+      </div>
+    </div>
+
+    <!-- Global toggle -->
+    <div class="toggle-section">
+      <div class="toggle-item">
+        <div class="toggle-label">
+          <span class="toggle-icon">🚀</span>
+          <div>
+            <div class="toggle-title">Enable Auto Fill</div>
+            <div class="toggle-desc">Show fill button on all websites</div>
+          </div>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="autoFillToggle" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+    </div>
+
+    <!-- Main function buttons -->
+    <div class="actions-section">
+      <button id="autoFillBtn" class="primary-btn" disabled>
+        <span class="btn-icon">✨</span>
+        One-click Form Fill
+      </button>
+      
+      <button id="analyzeJobBtn" class="secondary-btn">
+        <span class="btn-icon">🔍</span>
+        Analyze Job Match
+      </button>
+    </div>
+
+    <!-- User information management -->
+    <div class="info-section">
+      <div class="info-item">
+        <span class="info-label">Profile</span>
+        <button id="editProfileBtn" class="link-btn">Edit</button>
+      </div>
+      
+      <div class="info-item">
+        <span class="info-label">Application History</span>
+        <button id="viewHistoryBtn" class="link-btn">View</button>
+      </div>
+    </div>
+
+    <!-- Settings -->
+    <div class="settings-section">
+      <button id="settingsBtn" class="settings-btn">
+        <span class="btn-icon">⚙️</span>
+        Settings
+      </button>
+    </div>
+
+    <!-- Message box -->
+    <div id="messageBox" class="message-box hidden">
+      <p id="messageText"></p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+
